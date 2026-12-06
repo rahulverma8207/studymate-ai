@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "Personal AI Study Assistant and Smart AI Tutor with bilingual topic explanations, adaptive quizzes, downloadable PDF notes, and grounded PDF document chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
